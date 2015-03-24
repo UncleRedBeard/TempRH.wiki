@@ -1,0 +1,6 @@
+==TempRH==
+
+The beginnings of an idea for a much larger project.
+
+* Platform
+** Arduino UNO R3 and some wires
