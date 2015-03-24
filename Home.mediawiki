@@ -2,5 +2,7 @@
 
 The beginnings of an idea for a much larger project.
 
+* Intro / Overview
+::TempRH monitors temperature and relative humidity (&plusmn;0.02&ordm;). It checks the the temp and RH every 30 seconds and writes the output to an LCD screen. My intent with for TempRH is for it to be  generic enough to easily add on additional functionality (i.e. soil temperature sensor).
 * Platform
 ** Arduino UNO R3 and some wires
